@@ -1,0 +1,14 @@
+[
+  {
+    "type": "income",
+    "category": "salary",
+    "amount": 1200000,
+    "note": "monthly salary"
+  },
+  {
+    "type": "expense",
+    "category": "travel",
+    "amount": 5000,
+    "note": "travelling with friends"
+  }
+]
